@@ -1,0 +1,3 @@
+#!/usr/bin/env python3
+"""Placeholder MCP server binary. The demo never starts it."""
+print("demo placeholder: not an MCP server")

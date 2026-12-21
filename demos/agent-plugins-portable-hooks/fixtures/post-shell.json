@@ -1,0 +1,21 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "session-123",
+  "cwd": "PROJECT_ROOT",
+  "tool_use_id": "tool-2",
+  "tool_name": "RunCommand",
+  "tool_input": {
+    "cmd": "python3 -c \"open('src/app.ts','a').write('')\""
+  },
+  "tool_result": "",
+  "tool_profile": {
+    "name": "shell",
+    "input": {
+      "command": "python3 -c \"open('src/app.ts','a').write('')\""
+    },
+    "result": {
+      "output": "",
+      "exit_code": 0
+    }
+  }
+}

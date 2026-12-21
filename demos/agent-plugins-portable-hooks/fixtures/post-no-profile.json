@@ -1,0 +1,11 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "session-123",
+  "cwd": "PROJECT_ROOT",
+  "tool_use_id": "tool-4",
+  "tool_name": "ApplyPatch",
+  "tool_input": {
+    "patch": "*** Begin Patch\n*** Update File: src/app.ts\n"
+  },
+  "tool_result": "patched"
+}

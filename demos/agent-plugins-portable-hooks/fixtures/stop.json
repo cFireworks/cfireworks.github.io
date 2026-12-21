@@ -1,0 +1,6 @@
+{
+  "hook_event_name": "Stop",
+  "session_id": "session-123",
+  "cwd": "PROJECT_ROOT",
+  "continuation_active": false
+}
