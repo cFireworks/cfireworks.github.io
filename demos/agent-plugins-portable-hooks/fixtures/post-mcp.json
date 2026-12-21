@@ -1,0 +1,37 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "session-123",
+  "cwd": "PROJECT_ROOT",
+  "tool_use_id": "tool-3",
+  "tool_name": "mcp__workspace-files__write_file",
+  "tool_input": {
+    "path": "src/app.ts",
+    "contents": "const UNUSED = 1;"
+  },
+  "tool_result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "wrote src/app.ts"
+      }
+    ]
+  },
+  "tool_profile": {
+    "name": "mcp",
+    "input": {
+      "name": "write_file",
+      "arguments": {
+        "path": "src/app.ts",
+        "contents": "const UNUSED = 1;"
+      }
+    },
+    "result": {
+      "content": [
+        {
+          "type": "text",
+          "text": "wrote src/app.ts"
+        }
+      ]
+    }
+  }
+}

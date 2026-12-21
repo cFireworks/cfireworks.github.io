@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "lint-after-edit",
+  "version": "0.1.0",
+  "description": "After a file-editing tool, lint the requested paths and return findings as additional_context."
+}

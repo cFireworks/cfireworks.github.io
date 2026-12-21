@@ -1,0 +1,25 @@
+{
+  "hook_event_name": "PostToolUse",
+  "session_id": "session-123",
+  "cwd": "PROJECT_ROOT",
+  "tool_use_id": "tool-1",
+  "tool_name": "ReplaceText",
+  "tool_input": {
+    "path": "PROJECT_ROOT/src/app.ts",
+    "old_text": "await fetch('/api/status');",
+    "new_text": "const response = await fetch('/api/status');"
+  },
+  "tool_result": "File updated successfully.",
+  "tool_profile": {
+    "name": "file.modify",
+    "input": {
+      "operations": [
+        {
+          "kind": "edit",
+          "path": "PROJECT_ROOT/src/app.ts"
+        }
+      ]
+    },
+    "result": {}
+  }
+}
