@@ -1,0 +1,11 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "filesystem": {
+      "ask": [
+        "~/Notes",
+        { "path": "~/Reports", "access": "write", "yesLasts": "session" }
+      ]
+    }
+  }
+}

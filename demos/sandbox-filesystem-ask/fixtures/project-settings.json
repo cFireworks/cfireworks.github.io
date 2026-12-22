@@ -1,0 +1,12 @@
+{
+  "sandbox": {
+    "filesystem": {
+      "ask": [
+        {
+          "path": "~/Notes",
+          "reason": "ignored in project and local settings"
+        }
+      ]
+    }
+  }
+}
